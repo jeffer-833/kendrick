@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kira Clinic</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#222;
+    }
+
+    .container{
+      width:85%;
+      margin:auto;
+    }
+
+   
+
+    header{
+      background:#89b400;
+      padding:18px 0;
+    }
+
+    .navbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .logo img{
+      width:50px;
+    }
+
+    .logo h1{
+      color:white;
+      font-size:34px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    
+
+    .hero{
+      height:85vh;
+      background-image: url("images/ddd.jpg");
+      background-size: cover;
+      background-position: center;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:flex-end;
+      padding-right:100px;
+    }
+
+    .overlay{
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.5);
+    }
+
+    .hero-content{
+      position:relative;
+      color:white;
+      max-width:500px;
+    }
+
+    .hero-content h2{
+      font-size:52px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      margin-bottom:25px;
+      color:#ddd;
+    }
+
+    .buttons{
+      display:flex;
+      gap:15px;
+    }
+
+    .btn{
+      padding:14px 28px;
+      text-decoration:none;
+      border-radius:4px;
+      font-size:14px;
+      font-weight:600;
+      color:white;
+    }
+
+    .green{
+      background:#5d8f00;
+    }
+
+    .yellow{
+      background:#a8c900;
+    }
+
+
+    .services{
+      padding:70px 0;
+      background:white;
+    }
+
+    .services-title{
+      text-align:center;
+      margin-bottom:50px;
+      font-size:32px;
+    }
+
+    .service-box{
+      display:flex;
+      align-items:center;
+      gap:40px;
+      margin-bottom:50px;
+    }
+
+    .service-box img{
+      width:320px;
+      height:180px;
+      object-fit:cover;
+    }
+
+    .service-text h3{
+      font-size:32px;
+      line-height:1.1;
+      margin-bottom:10px;
+    }
+
+    .green-text{
+      color:#98b900;
+    }
+
+    .service-text p{
+      color:#777;
+      line-height:1.7;
+      font-size:14px;
+    }
+
+
+    footer{
+      background:#222;
+      color:white;
+      padding:50px 0 20px;
+    }
+
+    .footer-content{
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:40px;
+    }
+
+    .footer-box h4{
+      margin-bottom:15px;
+      font-size:18px;
+    }
+
+    .footer-box p,
+    .footer-box li{
+      color:#bbb;
+      font-size:14px;
+      line-height:2;
+    }
+
+    .footer-box ul{
+      list-style:none;
+    }
+
+    .copyright{
+      text-align:center;
+      margin-top:40px;
+      color:#aaa;
+      font-size:13px;
+    }
+
+
+    @media(max-width:900px){
+
+      .navbar{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      .hero{
+        justify-content:center;
+        text-align:center;
+        padding:20px;
+      }
+
+      .hero-content h2{
+        font-size:38px;
+      }
+
+      .service-box{
+        flex-direction:column;
+      }
+
+      .service-box.reverse{
+        flex-direction:column-reverse;
+      }
+
+      .service-box img{
+        width:100%;
+      }
+
+      .footer-content{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+  <header>
+    <div class="container navbar">
+
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png">
+        <h1>Kira Clinic</h1>
+      </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="partnership.html">Partnership</a></li>
+                <li><a href="doctor.html">Our Doctors</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+  </header>
+
+  
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h2>Welcome to Kira Clinic</h2>
+
+      <p>
+        We are clinic that offers consultation and treat various sickness
+      </p>
+
+      <div class="buttons">
+        <a href="#" class="btn green">Get Started</a>
+        <a href="#" class="btn yellow">Contact Us</a>
+      </div>
+    </div>
+
+  </section>
+
+  
+
+  <section class="services">
+
+    <div class="container">
+
+      <h2 class="services-title">Our Services</h2>
+
+
+      <div class="service-box">
+
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="service-text">
+          <h3>
+            Treatment for <br>
+            <span class="green-text">Illness</span>
+          </h3>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Vitae impedit totam illo aut. Minus neque voluptates at
+            maxime placeat, vitae nam fermentum.
+          </p>
+        </div>
+
+      </div>
+
+
+
+      <div class="service-box reverse">
+
+        <div class="service-text">
+          <h3>
+            Basic <br>
+            <span class="green-text">Laboratory</span>
+          </h3>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Vitae impedit totam illo aut. Minus neque voluptates at
+            maxime placeat, vitae nam fermentum.
+          </p>
+        </div>
+
+        <img src="ccc.jpg" alt="laboratory">
+
+      </div>
+
+     
+
+      <div class="service-box">
+
+        <img src="ddd.jpg" alt="Vaccination">
+
+        <div class="service-text">
+          <h3>
+            <span class="green-text">Vaccinations</span> <br>
+            for all
+          </h3>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Vitae impedit totam illo aut. Minus neque voluptates at
+            maxime placeat, vitae nam fermentum.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  
+  <footer>
+
+    <div class="container footer-content">
+
+      <div class="footer-box">
+        <h4>KIRA CLINIC</h4>
+
+        <p>
+          Rwanda, Nyagatare District <br>
+          Street: KN 43 <br>
+          Phone: +250 787 888 888 <br>
+          Email: info@kiraclinic.com
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Our Services</h4>
+
+        <ul>
+          <li>Consultation</li>
+          <li>Hospital</li>
+          <li>Dental</li>
+          <li>Vaccination</li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h4>Follow us</h4>
+
+        <ul>
+          <li>Facebook</li>
+          <li>Twitter</li>
+          <li>LinkedIn</li>
+          <li>YouTube</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      &copy; 2022 Kira Clinic. All rights reserved.
+    </div>
+
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Kira Clinic</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+
+        header{
+            background:#89b400;
+            padding:18px 0;
+        }
+
+        .container{
+            width:85%;
+            margin:auto;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:12px;
+        }
+
+        .logo img{
+            width:50px;
+        }
+
+        .logo h1{
+            color:white;
+            font-size:34px;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:25px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:14px;
+            font-weight:500;
+        }
+
+
+        .about{
+            padding:80px 0;
+            background:white;
+        }
+
+        .about-container{
+            width:85%;
+            margin:auto;
+
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:50px;
+            flex-wrap:wrap;
+        }
+
+        .about-image{
+            flex:1;
+        }
+
+        .about-image img{
+            width:100%;
+            border-radius:10px;
+            box-shadow:0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .about-text{
+            flex:1;
+        }
+
+        .about-text h2{
+            font-size:42px;
+            margin-bottom:20px;
+            color:#222;
+        }
+
+        .about-text p{
+            color:#666;
+            line-height:1.9;
+            margin-bottom:20px;
+            font-size:15px;
+        }
+
+        .about-btn{
+            display:inline-block;
+            background:#89b400;
+            color:white;
+            padding:14px 28px;
+            text-decoration:none;
+            border-radius:5px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .about-btn:hover{
+            background:#6d9000;
+        }
+
+        footer{
+            background:#1f1f1f;
+            color:white;
+            margin-top:60px;
+        }
+
+        .footer-container{
+            width:85%;
+            margin:auto;
+
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+
+            gap:40px;
+            padding:50px 0;
+        }
+
+        .footer-box h2,
+        .footer-box h3{
+            margin-bottom:20px;
+        }
+
+        .footer-box p,
+        .footer-box li{
+            color:#bdbdbd;
+            font-size:14px;
+            line-height:2;
+        }
+
+        .footer-box ul{
+            list-style:none;
+        }
+
+        .copyright{
+            background:#2c2c2c;
+            text-align:center;
+            padding:15px;
+            color:#bbb;
+            font-size:13px;
+        }
+
+        
+
+        @media(max-width:900px){
+
+            .navbar{
+                flex-direction:column;
+                gap:20px;
+            }
+
+            .about-container{
+                flex-direction:column;
+            }
+
+            .about-text{
+                text-align:center;
+            }
+
+            .footer-container{
+                flex-direction:column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+   
+
+    <header>
+
+        <div class="container navbar">
+
+            <div class="logo">
+                <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png">
+                <h1>Kira Clinic</h1>
+            </div>
+
+            
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="partnership.html">Partnership</a></li>
+                <li><a href="doctor.html">Our Doctors</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <section class="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1200&auto=format&fit=crop" alt="Clinic">
+
+            </div>
+
+            <div class="about-text">
+
+                <h2>About Kira Clinic</h2>
+
+                <p>
+                    Kira Clinic is a trusted healthcare center committed to
+                    providing quality treatment and professional medical services.
+                    Our clinic offers consultation, vaccination, laboratory
+                    services, and specialized healthcare for all patients.
+                </p>
+
+                <p>
+                    We focus on modern healthcare solutions, experienced doctors,
+                    and compassionate patient care to improve the well-being of
+                    our community.
+                </p>
+
+                <a href="#" class="about-btn">Learn More</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h2>KIRA CLINIC</h2>
+
+                <p>
+                    Rwanda, Nyagatare District<br>
+                    Street: KV 20 ST
+                </p>
+
+                <p>
+                    Phone: +250 787 888 888<br>
+                    Email: info@kiraclinic.com
+                </p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li>Consultation</li>
+                    <li>Hospital</li>
+                    <li>Dentist</li>
+                    <li>Vaccination</li>
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Follow us</h3>
+
+                <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>LinkedIn</li>
+                    <li>YouTube</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2022 Copyright, Kira Clinic. Ltd
+        </div>
+
+    </footer>
+
+</body>
+</html>
